@@ -14,6 +14,6 @@ jobs:
       contents: write
     steps:
       - name: Checkout
-        uses: actions/checkout@v6
+        uses: actions/checkout@3d3c42e5aac5ba805825da76410c181273ba90b1 # v7.0.1
       - name: Draft release
-        uses: KoblerS/release-drafter@v1
+        uses: KoblerS/release-drafter@49bc6fe409213d41eaa55e6170faabfa66d49943 # v1.0.0
